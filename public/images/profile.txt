@@ -1,0 +1,2 @@
+Place your profile image here as profile.jpg when ready.
+Path: public/images/profile.jpg
